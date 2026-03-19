@@ -1,0 +1,14 @@
+C:\Users\Аделя\source\repos\фортуна\bin\Debug\net8.0\фортуна.exe
+C:\Users\Аделя\source\repos\фортуна\bin\Debug\net8.0\фортуна.deps.json
+C:\Users\Аделя\source\repos\фортуна\bin\Debug\net8.0\фортуна.runtimeconfig.json
+C:\Users\Аделя\source\repos\фортуна\bin\Debug\net8.0\фортуна.dll
+C:\Users\Аделя\source\repos\фортуна\bin\Debug\net8.0\фортуна.pdb
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\фортуна.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\фортуна.AssemblyInfoInputs.cache
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\фортуна.AssemblyInfo.cs
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\фортуна.csproj.CoreCompileInputs.cache
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\фортуна.dll
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\refint\фортуна.dll
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\фортуна.pdb
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\фортуна.genruntimeconfig.cache
+C:\Users\Аделя\source\repos\фортуна\obj\Debug\net8.0\ref\фортуна.dll
