@@ -1,0 +1,176 @@
+﻿<Page x:Class="kursovay.BowlingPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:sys="clr-namespace:System;assembly=mscorlib"
+      Title="BowlingPage"
+      Background="White">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20">
+            <!-- Заголовок -->
+            <TextBlock Text="🎳 Боулинг клуб 'Фристайл'" 
+                      FontSize="32" 
+                      FontWeight="Bold" 
+                      Foreground="#2C3E50"
+                      Margin="0,0,0,10"/>
+
+            <TextBlock Text="8 профессиональных дорожек для игры в боулинг" 
+                      FontSize="16" 
+                      Foreground="#7F8C8D"
+                      Margin="0,0,0,30"/>
+
+            <!-- Блок с информацией -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Левая колонка - Наши дорожки -->
+                <Border Grid.Column="0" 
+                        Background="#F8F9F9" 
+                        CornerRadius="10" 
+                        Padding="20"
+                        Margin="0,0,10,0">
+                    <StackPanel>
+                        <TextBlock Text="Наши дорожки" 
+                                  FontSize="24" 
+                                  FontWeight="Bold"
+                                  Foreground="#2C3E50"
+                                  Margin="0,0,0,15"/>
+
+                        <Border Background="#E8F8F5" 
+                                CornerRadius="5" 
+                                Padding="15">
+                            <StackPanel>
+                                <TextBlock Text="✓ 8 профессиональных дорожек" 
+                                          Margin="0,5"/>
+                                <TextBlock Text="✓ Автоматическая система подсчета очков" 
+                                          Margin="0,5"/>
+                                <TextBlock Text="✓ Удобные диваны для отдыха" 
+                                          Margin="0,5"/>
+                                <TextBlock Text="✓ Прокат обуви и инвентаря" 
+                                          Margin="0,5"/>
+                                <TextBlock Text="✓ Бар с напитками и закусками" 
+                                          Margin="0,5"/>
+                            </StackPanel>
+                        </Border>
+
+                        <TextBlock Text="Стоимость:" 
+                                  FontSize="20" 
+                                  FontWeight="Bold"
+                                  Foreground="#2C3E50"
+                                  Margin="0,20,0,10"/>
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Border Grid.Column="0" 
+                                    Background="#F0F8FF" 
+                                    CornerRadius="5" 
+                                    Padding="10">
+                                <StackPanel>
+                                    <TextBlock Text="Пн-Чт" 
+                                              FontWeight="SemiBold"
+                                              Foreground="#2C3E50"/>
+                                    <TextBlock Text="800 ₽/час" 
+                                              FontSize="18"
+                                              Foreground="#27AE60"
+                                              FontWeight="Bold"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Grid.Column="1"
+    Background="#FEF9E7" 
+                                    CornerRadius="5" 
+                                    Padding="10"
+                                    Margin="10,0,0,0">
+                                <StackPanel>
+                                    <TextBlock Text="Пт-Вс" 
+                                              FontWeight="SemiBold"
+                                              Foreground="#2C3E50"/>
+                                    <TextBlock Text="1200 ₽/час" 
+                                              FontSize="18"
+                                              Foreground="#E67E22"
+                                              FontWeight="Bold"/>
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Правая колонка - Бронирование -->
+                <Border Grid.Column="1" 
+                        Background="#F0F8FF" 
+                        CornerRadius="10" 
+                        Padding="20">
+                    <StackPanel>
+                        <TextBlock Text="Забронировать дорожку" 
+                                  FontSize="24" 
+                                  FontWeight="Bold"
+                                  Foreground="#2C3E50"
+                                  Margin="0,0,0,15"/>
+
+                        <TextBlock Text="Выберите дату:" 
+                                  FontWeight="SemiBold"
+                                  Margin="0,5,0,5"/>
+                        <DatePicker x:Name="BookingDatePicker" 
+                                    Height="35"
+                                    Margin="0,0,0,15"/>
+
+                        <TextBlock Text="Выберите время:" 
+                                  FontWeight="SemiBold"
+                                  Margin="0,5,0,5"/>
+                        <ComboBox x:Name="TimeComboBox" 
+                                  Height="35"
+                                  Margin="0,0,0,15">
+                            <ComboBoxItem Content="12:00 - 13:00" IsSelected="True"/>
+                            <ComboBoxItem Content="13:00 - 14:00"/>
+                            <ComboBoxItem Content="14:00 - 15:00"/>
+                            <ComboBoxItem Content="15:00 - 16:00"/>
+                            <ComboBoxItem Content="16:00 - 17:00"/>
+                            <ComboBoxItem Content="17:00 - 18:00"/>
+                            <ComboBoxItem Content="18:00 - 19:00"/>
+                            <ComboBoxItem Content="19:00 - 20:00"/>
+                            <ComboBoxItem Content="20:00 - 21:00"/>
+                            <ComboBoxItem Content="21:00 - 22:00"/>
+                        </ComboBox>
+
+                        <TextBlock Text="Количество игроков:" 
+                                  FontWeight="SemiBold"
+                                  Margin="0,5,0,5"/>
+                        <ComboBox x:Name="PlayersComboBox" 
+                                  Height="35"
+                                  Margin="0,0,0,15">
+                            <ComboBoxItem Content="1" IsSelected="True"/>
+                            <ComboBoxItem Content="2"/>
+                            <ComboBoxItem Content="3"/>
+                            <ComboBoxItem Content="4"/>
+                            <ComboBoxItem Content="5"/>
+                            <ComboBoxItem Content="6"/>
+                        </ComboBox>
+
+                        <TextBlock Text="Дополнительные услуги:" 
+                                  FontWeight="SemiBold"
+                                  Margin="0,5,0,5"/>
+                        <CheckBox Content="Прокат обуви (+100 ₽)" Margin="0,5"/>
+                        <CheckBox Content="Прокат шаров (+50 ₽)" Margin="0,5"/>
+
+                        <Button x:Name="btnBookBowling"
+     Content="Забронировать"
+                                Background="#3498DB" 
+                                Foreground="White"
+                                FontSize="18"
+                                Height="45"
+                                Cursor="Hand"
+                                Margin="0,20,0,0"
+                                Click="btnBookBowling_Click"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</Page>                           

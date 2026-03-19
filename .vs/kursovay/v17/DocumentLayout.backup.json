@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\old\\source\\repos\\kursovay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|c:\\users\\old\\source\\repos\\kursovay\\kidspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:kidspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|c:\\users\\old\\source\\repos\\kursovay\\kidspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:kidspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|c:\\users\\old\\source\\repos\\kursovay\\restaurantpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:restaurantpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|C:\\Users\\old\\source\\repos\\kursovay\\restaurantpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:restaurantpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|C:\\Users\\old\\source\\repos\\kursovay\\bowlingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:bowlingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|C:\\Users\\old\\source\\repos\\kursovay\\bowlingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:bowlingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|C:\\Users\\old\\source\\repos\\kursovay\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|C:\\Users\\old\\source\\repos\\kursovay\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|C:\\Users\\old\\source\\repos\\kursovay\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|C:\\Users\\old\\source\\repos\\kursovay\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|C:\\Users\\old\\source\\repos\\kursovay\\karaokepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{02DDF6B9-4F8D-4BA6-9853-AC1FFE7952C8}|kursovay.csproj|solutionrelative:karaokepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 206,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KidsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\KidsPage.xaml.cs",
+              "RelativeDocumentMoniker": "KidsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\KidsPage.xaml.cs",
+              "RelativeToolTip": "KidsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:51:33.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KidsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\KidsPage.xaml",
+              "RelativeDocumentMoniker": "KidsPage.xaml",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\KidsPage.xaml*",
+              "RelativeToolTip": "KidsPage.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-17T18:32:34.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RestaurantPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\RestaurantPage.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantPage.xaml.cs",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\RestaurantPage.xaml.cs",
+              "RelativeToolTip": "RestaurantPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:20:01.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RestaurantPage.xaml",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\RestaurantPage.xaml",
+              "RelativeDocumentMoniker": "RestaurantPage.xaml",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\RestaurantPage.xaml",
+              "RelativeToolTip": "RestaurantPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-17T09:04:04.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BowlingPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\BowlingPage.xaml.cs",
+              "RelativeDocumentMoniker": "BowlingPage.xaml.cs",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\BowlingPage.xaml.cs",
+              "RelativeToolTip": "BowlingPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:57:50.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BowlingPage.xaml",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\BowlingPage.xaml",
+              "RelativeDocumentMoniker": "BowlingPage.xaml",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\BowlingPage.xaml",
+              "RelativeToolTip": "BowlingPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-12T21:44:15.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "RegisterPage.xaml.cs",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "RegisterPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:40:25.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\RegisterPage.xaml",
+              "RelativeToolTip": "RegisterPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-12T21:38:28.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\LoginPage.xaml.cs",
+              "RelativeToolTip": "LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:37:39.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "LoginPage.xaml",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\LoginPage.xaml",
+              "RelativeToolTip": "LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-12T21:36:55.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KaraokePage.xaml",
+              "DocumentMoniker": "C:\\Users\\old\\source\\repos\\kursovay\\KaraokePage.xaml",
+              "RelativeDocumentMoniker": "KaraokePage.xaml",
+              "ToolTip": "C:\\Users\\old\\source\\repos\\kursovay\\KaraokePage.xaml",
+              "RelativeToolTip": "KaraokePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-12T21:36:34.153Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

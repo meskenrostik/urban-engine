@@ -1,0 +1,63 @@
+﻿<Page x:Class="kursovay.RestaurantPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="RestaurantPage"
+      Background="White">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="🍽️ Ресторан 'Фристайл'" 
+                      FontSize="32" 
+                      FontWeight="Bold" 
+                      Foreground="#2C3E50"/>
+            <TextBlock Text="Изысканная европейская и авторская кухня" 
+                      FontSize="16" 
+                      Foreground="#7F8C8D"
+                      Margin="0,0,0,20"/>
+        </StackPanel>
+
+        <!-- Простое меню списком -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="🍟 ЗАКУСКИ" FontSize="20" FontWeight="Bold" Foreground="#E67E22" Margin="0,10"/>
+                <TextBlock Text="Картофель фри - 150 ₽" Margin="10,2"/>
+                <TextBlock Text="Сырные палочки - 200 ₽" Margin="10,2"/>
+                <TextBlock Text="Креветки в кляре - 350 ₽" Margin="10,2"/>
+
+                <TextBlock Text="🍖 ОСНОВНЫЕ БЛЮДА" FontSize="20" FontWeight="Bold" Foreground="#E67E22" Margin="0,10"/>
+                <TextBlock Text="Стейк Рибай - 850 ₽" Margin="10,2"/>
+                <TextBlock Text="Паста Карбонара - 420 ₽" Margin="10,2"/>
+                <TextBlock Text="Лосось на гриле - 650 ₽" Margin="10,2"/>
+
+                <TextBlock Text="🍰 ДЕСЕРТЫ" FontSize="20" FontWeight="Bold" Foreground="#E67E22" Margin="0,10"/>
+                <TextBlock Text="Чизкейк Нью-Йорк - 320 ₽" Margin="10,2"/>
+                <TextBlock Text="Тирамису - 290 ₽" Margin="10,2"/>
+                <TextBlock Text="Брауни с мороженым - 280 ₽" Margin="10,2"/>
+
+                <TextBlock Text="☕ НАПИТКИ" FontSize="20" FontWeight="Bold" Foreground="#E67E22" Margin="0,10"/>
+                <TextBlock Text="Кофе эспрессо - 120 ₽" Margin="10,2"/>
+                <TextBlock Text="Капучино - 180 ₽" Margin="10,2"/>
+                <TextBlock Text="Свежевыжатый сок - 220 ₽" Margin="10,2"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Кнопка -->
+        <Button Grid.Row="2" 
+                x:Name="btnBookTable" 
+                Content="Забронировать столик"
+                Background="#27AE60" 
+                Foreground="White"
+                FontSize="18"
+                Height="45"
+                Cursor="Hand"
+                Margin="0,20,0,0"
+                Click="btnBookTable_Click"/>
+    </Grid>
+</Page>      

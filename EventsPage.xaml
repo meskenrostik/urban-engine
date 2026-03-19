@@ -1,0 +1,146 @@
+﻿<Page x:Class="kursovay.EventsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="EventsPage"
+      Background="White">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20">
+            <TextBlock Text="📅 Афиша мероприятий" 
+                      FontSize="32" 
+                      FontWeight="Bold" 
+                      Foreground="#2C3E50"
+                      Margin="0,0,0,20"/>
+
+            <!-- Ближайшие события -->
+            <TextBlock Text="Ближайшие события" 
+                      FontSize="24" 
+                      FontWeight="Bold" 
+                      Foreground="#2C3E50"
+                      Margin="0,0,0,15"/>
+
+            <!-- Событие 1 -->
+            <Border Background="#F0F8FF" 
+                    CornerRadius="10" 
+                    Padding="15" 
+                    Margin="0,0,0,10">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" 
+                              Text="🎉" 
+                              FontSize="40" 
+                              Margin="0,0,15,0"/>
+
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="Вечеринка 'Диско 90-х'" 
+                                  FontSize="20" 
+                                  FontWeight="Bold"
+                                  Foreground="#2C3E50"/>
+                        <TextBlock Text="25 марта 2026, 20:00" 
+                                  Foreground="#7F8C8D"
+                                  Margin="0,5,0,5"/>
+                        <TextBlock Text="Вход свободный" 
+                                  Foreground="#27AE60"
+                                  FontWeight="Bold"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Событие 2 -->
+            <Border Background="#FEF9E7" 
+                    CornerRadius="10" 
+                    Padding="15" 
+                    Margin="0,0,0,10">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" 
+                              Text="🎤" 
+                              FontSize="40" 
+                              Margin="0,0,15,0"/>
+
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="Караоке-батл" 
+                                  FontSize="20" 
+                                  FontWeight="Bold"
+                                  Foreground="#2C3E50"/>
+                        <TextBlock Text="1 апреля 2026, 19:00" 
+                                  Foreground="#7F8C8D"
+                                  Margin="0,5,0,5"/>
+                        <TextBlock Text="Приз за лучшее исполнение" 
+                                  Foreground="#27AE60"
+                                  FontWeight="Bold"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Событие 3 -->
+            <Border Background="#E8F8F5" 
+                    CornerRadius="10" 
+                    Padding="15" 
+                    Margin="0,0,0,10">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" 
+                              Text="🎳" 
+                              FontSize="40" 
+                              Margin="0,0,15,0"/>
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="Турнир по боулингу" 
+                                  FontSize="20" 
+                                  FontWeight="Bold"
+                                  Foreground="#2C3E50"/>
+                        <TextBlock Text="15 апреля 2026, 15:00" 
+                                  Foreground="#7F8C8D"
+                                  Margin="0,5,0,5"/>
+                        <TextBlock Text="Взнос: 500 руб. Главный приз: 5000 руб." 
+                                  Foreground="#27AE60"
+                                  FontWeight="Bold"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Событие 4 -->
+            <Border Background="#FDEDEC" 
+                    CornerRadius="10" 
+                    Padding="15" 
+                    Margin="0,0,0,10">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" 
+                              Text="🎪" 
+                              FontSize="40" 
+                              Margin="0,0,15,0"/>
+
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="Детский праздник с аниматорами" 
+                                  FontSize="20" 
+                                  FontWeight="Bold"
+                                  Foreground="#2C3E50"/>
+                        <TextBlock Text="20 апреля 2026, 12:00" 
+                                  Foreground="#7F8C8D"
+                                  Margin="0,5,0,5"/>
+                        <TextBlock Text="Вход для детей до 7 лет бесплатно" 
+                                  Foreground="#27AE60"
+                                  FontWeight="Bold"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>
